@@ -1,0 +1,5 @@
+:80 {
+	@backend path /api/* /socket.io/* /uploads/*
+	reverse_proxy @backend server:3000
+	reverse_proxy client:3001
+}
